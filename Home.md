@@ -27,11 +27,11 @@
 ![屏幕截图 2024-09-17 141430](https://github.com/user-attachments/assets/87e4d1b0-c28c-4aaf-89d8-080d7ec4eb8a)
 ![屏幕截图 2024-09-17 141459](https://github.com/user-attachments/assets/3e744085-226e-4346-9122-dbe214465b6a)
 **提示：**
-亲测如果不在美国，要使用科学工具，选择美国地区节点，并打开以下其一选项：
+亲测如果不在美国，要使用科学工具（Clash/V2Ray/SSR），在服务商[👓NCloud 10元/月👓](https://xn--clouds-o43k.com/#/register?code=vZePW99Y "")购买订阅节点链接，选择美国地区节点，并打开以下其一选项：
 - 系统代理
 - TUN模式
 
-开启上方任意选项后，再次运行软件，便会自动识别当前代理并下载文件。<br>
+开启上方任意选项后，再次重新运行下载软件，便会自动识别当前代理并下载文件。<br>
 或者你可以手动配置代理实现代理下载，通过找到设置界面的端口，记下来并写到配置文件的PROXY选项，比如：
 ![屏幕截图 2024-09-17 143131](https://github.com/user-attachments/assets/90aead9e-4f89-4858-87b3-2f669602bc93)
 图中端口设置显示的是：7890，所以在PROXY设置为：`"http://localhost:7890"`。如下图所示
