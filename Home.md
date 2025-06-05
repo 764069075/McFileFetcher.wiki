@@ -27,7 +27,11 @@
 ![屏幕截图 2024-09-17 141430](https://github.com/user-attachments/assets/87e4d1b0-c28c-4aaf-89d8-080d7ec4eb8a)
 ![屏幕截图 2024-09-17 141459](https://github.com/user-attachments/assets/3e744085-226e-4346-9122-dbe214465b6a)
 **提示：**
-亲测如果不在美国，要使用科学工具，找到设置界面的端口，记下来写到配置文件的PROXY选项，比如：
+亲测如果不在美国，要使用科学工具，打开以下其一方式：
+- 系统代理
+- TUN模式
+软件便会自动识别当前代理并下载文件<br>
+或者手动配置代理，找到设置界面的端口，记下来写到配置文件的PROXY选项，比如：
 ![屏幕截图 2024-09-17 143131](https://github.com/user-attachments/assets/90aead9e-4f89-4858-87b3-2f669602bc93)
 图中端口设置显示的是：7890，所以在PROXY设置为：`"http://localhost:7890"`。如下图所示
 ![屏幕截图 2024-09-17 143607](https://github.com/user-attachments/assets/9b2e07f0-c300-4414-adb0-311536670c93)
