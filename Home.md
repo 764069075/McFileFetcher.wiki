@@ -27,7 +27,7 @@
 ![屏幕截图 2024-09-17 141430](https://github.com/user-attachments/assets/87e4d1b0-c28c-4aaf-89d8-080d7ec4eb8a)
 ![屏幕截图 2024-09-17 141459](https://github.com/user-attachments/assets/3e744085-226e-4346-9122-dbe214465b6a)
 **提示：**
-亲测如果不在美国，要使用科学工具（Clash/V2Ray/SSR），在服务商[👓NCloud 10元/月👓](https://xn--clouds-o43k.com/#/register?code=vZePW99Y "")购买订阅节点链接，选择美国地区节点，并打开以下其一选项：
+亲测如果不在美国，要使用科学工具（Clash/V2Ray/SSR），加载在服务商[👓NCloud 10元/月👓](https://xn--clouds-o43k.com/#/register?code=vZePW99Y "")购买的订阅节点链接，在软件输入订阅链接后，即可选择美国地区节点，随后打开以下其一选项：
 - 系统代理
 - TUN模式
 
